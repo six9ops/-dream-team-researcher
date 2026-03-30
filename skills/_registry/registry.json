@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "updated": "2026-03-30",
+  "skills": [
+    {
+      "id": "morning-briefing",
+      "name": "Morning Briefing",
+      "path": "morning-briefing/SKILL.md",
+      "trigger": "cron: 8am daily",
+      "lastRun": null,
+      "runCount": 0,
+      "successRate": null,
+      "version": "1.0",
+      "description": "Generates and delivers morning briefing to Timothy"
+    },
+    {
+      "id": "weekly-x-drafts",
+      "name": "Weekly X Drafts",
+      "path": "weekly-x-drafts/SKILL.md",
+      "trigger": "cron: Sundays 7pm",
+      "lastRun": null,
+      "runCount": 0,
+      "successRate": null,
+      "version": "1.0",
+      "description": "Spawns Writer agent to draft X posts for the week"
+    },
+    {
+      "id": "nightly-consolidation",
+      "name": "Nightly Memory Consolidation",
+      "path": "nightly-consolidation/SKILL.md",
+      "trigger": "cron: 2am daily",
+      "lastRun": null,
+      "runCount": 0,
+      "successRate": null,
+      "version": "1.0",
+      "description": "Consolidates memory into PARA layers"
+    },
+    {
+      "id": "openclaw-update",
+      "name": "OpenClaw Update Check",
+      "path": "openclaw-update/SKILL.md",
+      "trigger": "cron: Mondays 9am",
+      "lastRun": null,
+      "runCount": 0,
+      "successRate": null,
+      "version": "1.0",
+      "description": "Checks for OpenClaw updates and summarizes changes"
+    },
+    {
+      "id": "skill-review",
+      "name": "Skill Review",
+      "path": "skill-review/SKILL.md",
+      "trigger": "cron: Saturdays 10am",
+      "lastRun": null,
+      "runCount": 0,
+      "successRate": null,
+      "version": "1.0",
+      "description": "Meta-skill: reviews and improves other skills"
+    }
+  ]
+}

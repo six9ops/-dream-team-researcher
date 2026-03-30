@@ -1,0 +1,18 @@
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Session files (contain sensitive context)
+sessions/
+agent/
+.openclaw/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Sensitive config
+openclaw.json

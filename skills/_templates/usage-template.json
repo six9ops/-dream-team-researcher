@@ -1,0 +1,12 @@
+{
+  "skill": "[SKILL-NAME]",
+  "date": "[DATE]",
+  "startTime": "[ISO-TIMESTAMP]",
+  "endTime": null,
+  "durationSeconds": null,
+  "status": "running",
+  "trigger": "[cron|manual]",
+  "result": null,
+  "error": null,
+  "notes": "[OPTIONAL]"
+}
